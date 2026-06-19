@@ -1,0 +1,10 @@
+create table pessoas (
+  id bigint  generayed always as produto primary key not null,
+  coluna1 text
+  coluna2 varchar(15)
+  coluna3 int
+);
+--entidade geralmente se refere a tabela que voces querem criar
+--coluna 1 foi colocada como texto, que eh a premissa mais basica escrita da coluna--
+--coluna 2 foi utilizada o varchar para mostrar como voce limita a quatidade de caracteres--
+--coluna 3 se refere ao item de configuração mais baixo para inserir numeros (int esta associado a inteiro, ou seja, um número inteiro)
